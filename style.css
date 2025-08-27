@@ -1,0 +1,654 @@
+/* ------------------------- */
+/* --- GENERAL & RESETS --- */
+/* ------------------------- */
+
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+html, body {
+ width: 100%;
+ overflow-x: hidden;
+ font-family: Arial, sans-serif;
+ position: relative;
+}
+
+/* ------------------------- */
+/* -------- HEADER --------- */
+/* ------------------------- */
+
+header {
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 100%;
+ z-index: 1000;
+}
+
+.navbar {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background-color: rgba(0, 0, 0, 0.6);
+ color: white;
+ min-height: 80px;
+ padding: 0 30px;
+}
+
+/* --- Logo --- */
+.logo a {
+ display: flex;
+ align-items: center;
+ text-decoration: none;
+}
+
+.logo img {
+ height: 70px; /* Adjust logo size */
+ width: auto;
+ object-fit: contain;
+}
+.site-title {
+    display: none; /* Hidden by default, shown on larger screens */
+}
+
+
+/* --- Navigation Links --- */
+.nav-links {
+ display: flex;
+ list-style: none;
+}
+
+.nav-item {
+ position: relative;
+}
+
+.nav-item > a {
+ display: block;
+ padding: 30px 20px;
+ color: white;
+ text-decoration: none;
+ font-weight: bold;
+ transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-item > a:hover {
+ background-color: white;
+ color: black;
+}
+
+/* --- Mega Dropdown Menu --- */
+.mega-dropdown {
+ display: none;
+ position: absolute;
+ top: 100%;
+ left: 0;
+ background-color: #f9f9f9;
+ padding: 20px;
+ box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+ min-width: 220px; /* Width of the dropdown */
+ z-index: 1001;
+}
+
+.nav-item:hover .mega-dropdown {
+ display: block;
+}
+
+.dropdown-column a {
+ display: block;
+ padding: 8px 10px;
+ color: #333;
+ text-decoration: none;
+ font-size: 14px;
+}
+
+.dropdown-column a:hover {
+ background-color: #ddd;
+ color: black;
+}
+
+/* --- Hamburger Menu (for Mobile) --- */
+.hamburger {
+ display: none;
+ cursor: pointer;
+}
+
+.bar {
+ display: block;
+ width: 25px;
+ height: 3px;
+ margin: 5px auto;
+ transition: all 0.3s ease-in-out;
+ background-color: white;
+}
+
+
+/* ------------------------- */
+/* ------ HERO SECTION ----- */
+/* ------------------------- */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.video-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.video-wrapper video {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+    }
+    
+    .video-wrapper {
+        position: relative;
+    }
+    
+    .video-wrapper video {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero .container {
+        /* padding-top: 80px; */
+        /* padding-bottom: 10px; */
+    }
+}
+
+.hero h2 {
+ font-size: 2.5rem;
+ margin-bottom: 10px;
+}
+
+.hero p {
+ font-size: 1.2rem;
+}
+
+
+/* ------------------------- */
+/* -- WHAT'S NEW SECTION -- */
+/* ------------------------- */
+.whats-new {
+ padding: 60px 20px;
+ background-color: #fff;
+}
+
+@media (max-width: 768px) {
+    .whats-new {
+        padding: 20px 15px; /* Reduced top padding */
+        margin-top: 0; /* Ensure no top margin */
+    }
+
+    .whats-new .container {
+        gap: 20px;
+        margin-top: 0; /* Remove any top margin from container */
+    }
+}
+
+.whats-new .container {
+ max-width: 1300px;
+ margin: 0 auto;
+ display: flex;
+ gap: 40px;
+ flex-wrap: wrap;
+ align-items: flex-start;
+}
+
+.left-column {
+ flex: 1;
+ min-width: 300px;
+}
+
+.left-column h2 {
+ font-size: 36px;
+ font-weight: bold;
+ color: #333;
+}
+
+.left-column h2 span {
+ color: #999;
+}
+
+.notice {
+ font-weight: bold;
+ margin: 20px 0 10px;
+ font-size: 18px;
+ color: #222;
+}
+
+.news-link {
+ display: block;
+ margin-bottom: 10px;
+ padding: 10px 15px;
+ background-color: #eef5ff;
+ border-left: 4px solid #004aad;
+ text-decoration: none;
+ color: #004aad;
+ font-weight: 600;
+ transition: background 0.3s ease;
+}
+
+.news-link:hover {
+ background-color: #d6e8ff;
+}
+
+.right-column {
+ flex: 1.5;
+ min-width: 300px;
+ display: flex;
+ flex-direction: column;
+ gap: 20px;
+}
+
+.popup-zone h3 {
+ font-size: 20px;
+ font-weight: bold;
+ margin-bottom: 10px;
+ color: #111;
+}
+
+.popup-image,
+.bottom-banner-image {
+ width: 100%;
+ border-radius: 8px;
+ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ------------------------- */
+/* - TAEKWONDO INFO SECTION- */
+/* ------------------------- */
+.taekwondo-info {
+ display: flex;
+ position: relative;
+ width: 100%;
+ height: 450px;
+ align-items: center; /* Vertically align items */
+}
+
+.taekwondo-info .info-box {
+ flex: 1;
+ height: 100%;
+ background-size: cover;
+ background-position: center;
+ position: relative;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.side-text {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    opacity: 0.6;
+}
+
+.info-box.left .side-text {
+    left: -20px;
+}
+
+.info-box.right .side-text {
+    right: -20px;
+}
+
+.center-label {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    z-index: 10;
+}
+
+.polygon {
+ padding: 30px;
+ color: white;
+ border: 2px solid rgba(255, 255, 255, 0.7);
+ clip-path: polygon(15% 0%, 85% 0%, 100% 20%, 100% 80%, 85% 100%, 15% 100%, 0% 80%, 0% 20%);
+ background: rgba(0, 0, 0, 0.6);
+ max-width: 350px;
+ text-align: center;
+}
+
+.polygon h2 {
+ font-size: 20px;
+ margin-bottom: 10px;
+}
+
+.polygon p {
+ font-size: 14px;
+ margin-bottom: 15px;
+}
+
+.polygon a {
+ color: white;
+ border: 1px solid white;
+ padding: 5px 15px;
+ text-decoration: none;
+ transition: background 0.3s, color 0.3s;
+}
+
+.polygon a:hover {
+ background: white;
+ color: black;
+}
+
+/* ------------------------- */
+/* --- PROGRAM BANNER --- */
+/* ------------------------- */
+.program-banner {
+ display: flex;
+ align-items: center;
+ background-color: #d90429; /* Changed to a more standard red */
+ padding: 40px;
+ gap: 40px; /* space between image & text */
+ margin: 40px 0;
+}
+
+.program-image {
+    flex: 1;
+}
+
+.program-image img {
+ max-width: 100%;
+ height: auto;
+ border-radius: 8px;
+ transition: transform 0.3s ease;
+}
+
+.program-image img:hover {
+ transform: scale(1.05);
+}
+
+.program-content {
+  flex: 1.5;
+ color: white;
+}
+
+.program-content h2 {
+ font-size: 2.2rem;
+ margin-bottom: 20px;
+ font-weight: 300;
+}
+
+.program-content h2 span {
+ font-weight: bold;
+}
+
+.program-content p {
+ font-size: 1.1rem;
+ line-height: 1.5;
+ margin-bottom: 20px;
+}
+
+.program-btn {
+ display: inline-block;
+ padding: 10px 20px;
+ background-color: white;
+ color: #d90429;
+ text-decoration: none;
+ font-weight: bold;
+ border-radius: 4px;
+ transition: background-color 0.3s, color 0.3s;
+}
+
+.program-btn:hover {
+ background-color: #2b2d42;
+ color: white;
+}
+
+/* ------------------------- */
+/* ---- LOGO SLIDER -------- */
+/* ------------------------- */
+
+.logo-slider {
+ overflow: hidden;
+ background-color: #fff;
+ padding: 30px 0;
+ border-top: 1px solid #eee;
+ border-bottom: 1px solid #eee;
+}
+
+.slide-track {
+ display: flex;
+ width: calc(250px * 16); /* Updated for 8 logos duplicated */
+ animation: scroll-left 40s linear infinite;
+}
+
+.slide-track a {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ width: 250px;
+}
+
+.slide-track img {
+ width: 150px;
+ height: 60px;
+ object-fit: contain;
+ transition: transform 0.3s ease;
+  filter: grayscale(100%);
+  opacity: 0.7;
+}
+
+.slide-track img:hover {
+ transform: scale(1.1);
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+@keyframes scroll-left {
+ 0% { transform: translateX(0); }
+ 100% { transform: translateX(calc(-250px * 8)); } /* Half of the track width */
+}
+
+/* ------------------------- */
+/* -------- FOOTER --------- */
+/* ------------------------- */
+
+.footer {
+ background-color: #111;
+ color: #aaa;
+ padding: 50px 20px;
+}
+
+.footer-container {
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-start;
+ max-width: 1400px;
+ margin: 0 auto;
+ flex-wrap: wrap;
+ gap: 30px;
+}
+
+.footer-left {
+ flex: 2;
+ min-width: 300px;
+}
+
+.footer-logo {
+ width: 100px;
+ height: auto;
+ margin-bottom: 15px;
+}
+
+.footer-left p {
+ font-size: 14px;
+ line-height: 1.6;
+}
+
+
+/* -------------------------------------------------- */
+/* ---------------- MEDIA QUERIES ------------------- */
+/* -------------------------------------------------- */
+
+/* --- DESKTOP (show site title) --- */
+@media (min-width: 1025px) {
+    .site-title {
+        display: inline;
+        color: white;
+        margin-left: 15px;
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+}
+
+
+/* --- TABLET (max-width: 1024px) --- */
+@media (max-width: 1024px) {
+ .nav-item > a {
+  padding: 30px 15px;
+    font-size: 0.9rem;
+ }
+ .program-banner {
+  flex-direction: column;
+  text-align: center;
+ }
+  .taekwondo-info {
+    flex-direction: column;
+    height: auto;
+  }
+  .taekwondo-info .info-box {
+    width: 100%;
+    min-height: 350px;
+  }
+  .center-label {
+    display: none; /* Hide the vertical label on tablet */
+  }
+  .side-text {
+      display: none; /* Hide side text on tablet */
+  }
+}
+
+
+/* --- MOBILE (max-width: 768px) --- */
+@media (max-width: 768px) {
+ /* --- Navbar & Hamburger Menu --- */
+ .hamburger {
+  display: block;
+  z-index: 1001; /* Above navbar background */
+ }
+
+ .nav-links {
+  position: fixed;
+  left: -100%; /* Hide off-screen */
+  top: 0;
+  flex-direction: column;
+  background-color: rgba(0, 0, 0, 0.98);
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  transition: left 0.3s ease-in-out;
+  padding-top: 100px;
+    overflow-y: auto; /* Allow scrolling if menu is long */
+ }
+
+ .nav-links.active {
+  left: 0;
+ }
+
+ .nav-item {
+  padding: 5px 0;
+ }
+
+ .nav-item > a {
+  font-size: 1.2rem;
+    padding: 15px 20px;
+ }
+
+  /* --- Mobile Dropdown Handling --- */
+ .nav-item:hover .mega-dropdown {
+  display: none; /* Disable hover dropdown on mobile */
+ }
+
+  .mega-dropdown {
+    position: static; /* Let it flow in the document */
+    display: none; /* Hide by default */
+    background-color: #222; /* Darker background for contrast */
+    box-shadow: none;
+    padding: 10px 0;
+    width: 100%;
+  }
+
+  /* NEW: Show dropdown when parent is active (clicked) */
+  .nav-item.dropdown-active .mega-dropdown {
+    display: block;
+  }
+
+  .dropdown-column a {
+    color: #ccc;
+    font-size: 1rem;
+    padding: 12px 20px;
+    text-align: center;
+  }
+
+  .dropdown-column a:hover {
+    background-color: #333;
+    color: white;
+  }
+
+ /* Hamburger Animation */
+ .hamburger.active .bar:nth-child(2) {
+  opacity: 0;
+ }
+ .hamburger.active .bar:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+ }
+ .hamburger.active .bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+ }
+
+ /* --- Other Section Adjustments --- */
+  .logo img {
+    height: 60px;
+  }
+ .hero h2 {
+  font-size: 2rem;
+ }
+  .hero p {
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+  .whats-new .container {
+    gap: 20px;
+  }
+  .left-column h2 {
+    font-size: 28px;
+  }
+  .program-content h2 {
+    font-size: 1.8rem;
+  }
+ .footer-container {
+  flex-direction: column;
+  text-align: center;
+    align-items: center;
+ }
+
+ .footer-right {
+  margin-top: 20px;
+  justify-content: center;
+ }
+}

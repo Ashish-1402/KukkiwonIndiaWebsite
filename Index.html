@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kukkiwon North India Branch Pvt. Ltd</title>
   <link rel="stylesheet" href="style.css" />
+<script src="script.js"></script>
 
 </head>
 
@@ -12,86 +13,85 @@
   <!-- ✅ Floating TCON Button -->
   <a href="" class="tcon-button"></a>
 
-  <!-- ✅ Header -->
+<!-- ✅ Header -->
   <header>
-  
-   <nav class="navbar">
-  <!-- LEFT: Logo / KINL -->
-  <div class="logo">
-    <a href="KINL.png"></a>
-    <img src="KINL.png" />
-  </div>
-
-  <!-- CENTER: Navigation links -->
-  <ul class="nav-links">
-    <li class="nav-item">
-      <a href="#">Introduction of Kukkiwon</a>
-      <div class="mega-dropdown">
-        <div class="dropdown-column">
-          <a href="Pages/I.html">Greeting</a>
-          <a href="Pages/I.html">KUKKIWON India</a>
-          <a href="Pages/I.html">KUKKIWON India Office</a>
-          <a href="Pages/I.html">Board of Directors</a>
-          <a href="Pages/I.html">Taekwondo India Dispatch Masters</a>
-        </div>
+    <nav class="navbar">
+      <!-- LEFT: Logo / KINL -->
+      <div class="logo">
+        <a href="Index.html">
+          <img src="KINL.png" alt="KINL Logo" />
+        </a>
+        <span class="site-title">Kukkiwon North India Branch</span>
       </div>
-    </li>
-    <li class="nav-item">
-      <a href="#">Major Business</a>
-      <div class="mega-dropdown">
-        <div class="dropdown-column">
-          <a href="https://www.kukkiwon.or.kr/eng/contents/view?contentsNo=83&menuLevel=2&menuNo=84">Promotion Test</a>
-          <a href="#">Training Leaders</a>
-          <a href="#">Research</a>
-          <a href="#">Demonstration Team</a>
-          <a href="#">Hanmadan</a>
-        </div>
+
+      <!-- CENTER: Navigation links -->
+      <div class="nav-container">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="#">Introduction of Kukkiwon</a>
+            <div class="mega-dropdown">
+              <div class="dropdown-column">
+                <a href="Pages/I.html">Greeting</a>
+                <a href="Pages/I.html">KUKKIWON India</a>
+                <a href="Pages/I.html">KUKKIWON India Office</a>
+                <a href="Pages/I.html">Board of Directors</a>
+                <a href="Pages/I.html">Taekwondo India Dispatch Masters</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#">Major Business</a>
+            <div class="mega-dropdown">
+              <div class="dropdown-column">
+                <a href="https://www.kukkiwon.or.kr/eng/contents/view?contentsNo=83&menuLevel=2&menuNo=84">Promotion Test</a>
+                <a href="#">Training Leaders</a>
+                <a href="#">Research</a>
+                <a href="#">Demonstration Team</a>
+                <a href="#">Hanmadan</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#">Promotion</a>
+            <div class="mega-dropdown">
+              <div class="dropdown-column">
+                <a href="#">Events</a>
+                <a href="#">Media Gallery</a>
+                <a href="#">News</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#">Information Board</a>
+            <div class="mega-dropdown">
+              <div class="dropdown-column">
+                <a href="#">Meaning of Taekwondo</a>
+                <a href="#">History</a>
+                <a href="#">Spirit</a>
+                <a href="#">Regulations</a>
+              </div>
+            </div>
+          </li>
+        </ul>
       </div>
-    </li>
-    <li class="nav-item">
-      <a href="#">Promotion</a>
-      <div class="mega-dropdown">
-        <div class="dropdown-column">
-          <a href="#">Events</a>
-          <a href="#">Media Gallery</a>
-          <a href="#">News</a>
-        </div>
+
+      <!-- Hamburger Menu -->
+      <div class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
       </div>
-    </li>
-    <li class="nav-item">
-      <a href="#">Information Board</a>
-      <div class="mega-dropdown">
-        <div class="dropdown-column">
-          <a href="#">Meaning of Taekwondo</a>
-          <a href="#">History</a>
-          <a href="#">Spirit</a>
-          <a href="#">Regulations</a>
-        </div>
-      </div>
-    </li>
-  </ul>
-
-  <!-- RIGHT: Optional extras 
-  <div class="extras">
-    <a class="btn" href="#">TCON Membership</a>
-  </div>-->
-</nav>
-
-
-
+    </nav>
   </header>
 
-
-  <section id="Major Business" class="hero">
-    <div class="container">
+ <section id="hero" class="hero">
     <div class="video-wrapper">
-        <video controls autoplay muted loop>
-          <source src="taekwondo.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-      </div>
+        <!-- We'll add video dynamically through JS -->
     </div>
-  </section>
+    <div class="container">
+        <!-- Your hero content -->
+    </div>
+</section>
 
 
  <section class="whats-new">
@@ -230,6 +230,5 @@
 
 
 
-<script src="script.js"></script>
 </body>
 </html>
